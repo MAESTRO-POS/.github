@@ -1,0 +1,104 @@
+<svg width="860" height="380" viewBox="0 0 860 380" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <!-- BG -->
+  <rect width="860" height="380" rx="16" fill="#0d1117"/>
+  <rect x="1" y="1" width="858" height="378" rx="15" fill="none" stroke="#2a0000" stroke-width="1"/>
+
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="860" height="3" rx="2" fill="#ff1b2d"/>
+
+  <!-- Section label -->
+  <text x="32" y="38" font-size="10" fill="#ff1b2d" font-weight="700" letter-spacing="3">◈  WHAT WE BUILD</text>
+  <line x1="32" y1="48" x2="828" y2="48" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Description -->
+  <text x="32" y="72" font-size="13" fill="#8b949e">MAESTRO POS adalah enterprise business operating system untuk bisnis Indonesia — menggabungkan</text>
+  <text x="32" y="90" font-size="13" fill="#8b949e">seluruh lini operasional dalam satu platform terpadu oleh <tspan fill="#e6edf3" font-weight="600">PT Zyntrix Artificial Intelligence Indonesia.</tspan></text>
+
+  <!-- Card Row 1 -->
+  <!-- Card 1 -->
+  <rect x="32" y="110" width="178" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="52" y="136" font-size="16">🧾</text>
+  <text x="76" y="137" font-size="13" fill="#ff4d4d" font-weight="600">POS System</text>
+  <text x="52" y="154" font-size="10" fill="#555">Multi-cashier · Offline-first</text>
+  <text x="52" y="168" font-size="10" fill="#555">ESC/POS · Realtime sync</text>
+
+  <!-- Card 2 -->
+  <rect x="220" y="110" width="178" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="240" y="136" font-size="16">📦</text>
+  <text x="264" y="137" font-size="13" fill="#ff4d4d" font-weight="600">Inventory</text>
+  <text x="240" y="154" font-size="10" fill="#555">FIFO/FEFO · Multi-warehouse</text>
+  <text x="240" y="168" font-size="10" fill="#555">Auto-alert · HPP otomatis</text>
+
+  <!-- Card 3 -->
+  <rect x="408" y="110" width="178" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="428" y="136" font-size="16">🏭</text>
+  <text x="452" y="137" font-size="13" fill="#ff4d4d" font-weight="600">Production</text>
+  <text x="428" y="154" font-size="10" fill="#555">Work Order · BOM · QC</text>
+  <text x="428" y="168" font-size="10" fill="#555">Waste tracking · Jadwal</text>
+
+  <!-- Card 4 -->
+  <rect x="596" y="110" width="232" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="616" y="136" font-size="16">💰</text>
+  <text x="640" y="137" font-size="13" fill="#ff4d4d" font-weight="600">Finance</text>
+  <text x="616" y="154" font-size="10" fill="#555">Double-entry · P&amp;L · Balance Sheet</text>
+  <text x="616" y="168" font-size="10" fill="#555">Cash Flow · Pajak · AR · AP</text>
+
+  <!-- Card Row 2 -->
+  <!-- Card 5 -->
+  <rect x="32" y="200" width="178" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="52" y="226" font-size="16">👥</text>
+  <text x="76" y="227" font-size="13" fill="#ff4d4d" font-weight="600">HRD &amp; Payroll</text>
+  <text x="52" y="244" font-size="10" fill="#555">Face Attend · Shift · PPh21</text>
+  <text x="52" y="258" font-size="10" fill="#555">BPJS · Slip gaji digital</text>
+
+  <!-- Card 6 -->
+  <rect x="220" y="200" width="178" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="240" y="226" font-size="16">🛒</text>
+  <text x="264" y="227" font-size="13" fill="#ff4d4d" font-weight="600">Procurement</text>
+  <text x="240" y="244" font-size="10" fill="#555">Auto-PO · Supplier rating</text>
+  <text x="240" y="258" font-size="10" fill="#555">AP aging · RFQ compare</text>
+
+  <!-- Card 7 -->
+  <rect x="408" y="200" width="178" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="428" y="226" font-size="16">💎</text>
+  <text x="452" y="227" font-size="13" fill="#ff4d4d" font-weight="600">CRM</text>
+  <text x="428" y="244" font-size="10" fill="#555">Loyalty · E-Commerce</text>
+  <text x="428" y="258" font-size="10" fill="#555">Pre-order · NPS · Blast WA</text>
+
+  <!-- Card 8 -->
+  <rect x="596" y="200" width="110" height="76" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="616" y="226" font-size="16">🏪</text>
+  <text x="640" y="227" font-size="13" fill="#ff4d4d" font-weight="600">Outlet</text>
+  <text x="616" y="244" font-size="10" fill="#555">Multi-branch</text>
+  <text x="616" y="258" font-size="10" fill="#555">Consolidation</text>
+
+  <!-- Card 9 -->
+  <rect x="716" y="200" width="112" height="76" rx="10" fill="#1a0000" stroke="#ff1b2d" stroke-width="1"/>
+  <text x="736" y="226" font-size="16">🤖</text>
+  <text x="760" y="227" font-size="13" fill="#ff1b2d" font-weight="600">AI Layer</text>
+  <text x="736" y="244" font-size="10" fill="#666">GPT-4o</text>
+  <text x="736" y="258" font-size="10" fill="#666">Forecast · RFM</text>
+
+  <!-- Bottom stats bar -->
+  <rect x="32" y="298" width="796" height="56" rx="10" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  
+  <line x1="223" y1="310" x2="223" y2="342" stroke="#1a0000" stroke-width="1"/>
+  <line x1="430" y1="310" x2="430" y2="342" stroke="#1a0000" stroke-width="1"/>
+  <line x1="637" y1="310" x2="637" y2="342" stroke="#1a0000" stroke-width="1"/>
+
+  <text x="128" y="322" text-anchor="middle" font-size="20" font-weight="700" fill="#ff1b2d">12</text>
+  <text x="128" y="340" text-anchor="middle" font-size="9" fill="#555" letter-spacing="2">DOMAINS</text>
+
+  <text x="327" y="322" text-anchor="middle" font-size="20" font-weight="700" fill="#ff1b2d">68</text>
+  <text x="327" y="340" text-anchor="middle" font-size="9" fill="#555" letter-spacing="2">MODULES</text>
+
+  <text x="534" y="322" text-anchor="middle" font-size="20" font-weight="700" fill="#ff1b2d">285+</text>
+  <text x="534" y="340" text-anchor="middle" font-size="9" fill="#555" letter-spacing="2">FEATURES</text>
+
+  <text x="745" y="322" text-anchor="middle" font-size="20" font-weight="700" fill="#ff1b2d">5</text>
+  <text x="745" y="340" text-anchor="middle" font-size="9" fill="#555" letter-spacing="2">USER ROLES</text>
+
+  <!-- Bottom line -->
+  <line x1="32" y1="368" x2="828" y2="368" stroke="#1a0000" stroke-width="1"/>
+  <text x="430" y="378" text-anchor="middle" font-size="9" fill="#333">MAESTRO POS · PT Zyntrix Artificial Intelligence Indonesia</text>
+</svg>

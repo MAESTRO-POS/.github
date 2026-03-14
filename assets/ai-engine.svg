@@ -1,0 +1,88 @@
+<svg width="860" height="380" viewBox="0 0 860 380" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <rect width="860" height="380" rx="16" fill="#0d1117"/>
+  <rect x="1" y="1" width="858" height="378" rx="15" fill="none" stroke="#2a0000" stroke-width="1"/>
+  <rect x="0" y="0" width="860" height="3" rx="2" fill="#ff1b2d"/>
+
+  <text x="32" y="38" font-size="10" fill="#ff1b2d" font-weight="700" letter-spacing="3">◈  AI ENGINE</text>
+  <line x1="32" y1="48" x2="828" y2="48" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Data Sources -->
+  <rect x="60" y="60" width="740" height="52" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="430" y="80" text-anchor="middle" font-size="11" fill="#888" letter-spacing="2" font-weight="600">DATA SOURCES</text>
+  <text x="430" y="100" text-anchor="middle" font-size="10" fill="#555">POS Transactions · Inventory · Customer Behavior · Attendance · Procurement · Finance · Production</text>
+
+  <!-- Arrow -->
+  <line x1="430" y1="112" x2="430" y2="128" stroke="#3a0000" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="423,124 437,124 430,132" fill="#ff1b2d"/>
+
+  <!-- AI Engine core -->
+  <rect x="180" y="136" width="500" height="60" rx="12" fill="#1a0000" stroke="#ff1b2d" stroke-width="2"/>
+  <!-- Glow effect simulation -->
+  <rect x="181" y="137" width="498" height="58" rx="11" fill="none" stroke="#ff003c" stroke-width="0.5" opacity="0.5"/>
+  <text x="430" y="160" text-anchor="middle" font-size="14" fill="#ff1b2d" font-weight="700" letter-spacing="2">⚡  AI ENGINE  ·  GPT-4o</text>
+  <text x="430" y="182" text-anchor="middle" font-size="10" fill="#666">pgvector · Supabase Edge Functions · Deno · FaceNet on-device · TFLite Flutter</text>
+
+  <!-- Arrow -->
+  <line x1="430" y1="196" x2="430" y2="212" stroke="#3a0000" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="423,208 437,208 430,216" fill="#ff1b2d"/>
+
+  <!-- Output cards row -->
+  <!-- Card 1 -->
+  <rect x="32" y="220" width="172" height="80" rx="10" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="118" y="248" text-anchor="middle" font-size="22">📈</text>
+  <text x="118" y="270" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Demand</text>
+  <text x="118" y="286" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Forecasting</text>
+
+  <!-- Card 2 -->
+  <rect x="214" y="220" width="172" height="80" rx="10" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="300" y="248" text-anchor="middle" font-size="22">💹</text>
+  <text x="300" y="270" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Sales</text>
+  <text x="300" y="286" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Analytics</text>
+
+  <!-- Card 3 -->
+  <rect x="396" y="220" width="172" height="80" rx="10" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="482" y="248" text-anchor="middle" font-size="22">🔄</text>
+  <text x="482" y="270" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Smart</text>
+  <text x="482" y="286" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Reordering</text>
+
+  <!-- Card 4 -->
+  <rect x="578" y="220" width="110" height="80" rx="10" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="633" y="248" text-anchor="middle" font-size="22">🚨</text>
+  <text x="633" y="270" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Anomaly</text>
+  <text x="633" y="286" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Detection</text>
+
+  <!-- Card 5 -->
+  <rect x="698" y="220" width="130" height="80" rx="10" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="763" y="248" text-anchor="middle" font-size="22">🤳</text>
+  <text x="763" y="270" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Face</text>
+  <text x="763" y="286" text-anchor="middle" font-size="12" fill="#ff4d4d" font-weight="600">Attendance</text>
+
+  <!-- Row 2 cards (smaller) -->
+  <rect x="32" y="314" width="130" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="97" y="334" text-anchor="middle" font-size="11">👥</text>
+  <text x="97" y="350" text-anchor="middle" font-size="10" fill="#555">Customer Insights</text>
+
+  <rect x="172" y="314" width="130" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="237" y="334" text-anchor="middle" font-size="11">🧠</text>
+  <text x="237" y="350" text-anchor="middle" font-size="10" fill="#555">Business Intelligence</text>
+
+  <rect x="312" y="314" width="130" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="377" y="334" text-anchor="middle" font-size="11">🎯</text>
+  <text x="377" y="350" text-anchor="middle" font-size="10" fill="#555">RFM Analysis</text>
+
+  <rect x="452" y="314" width="130" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="517" y="334" text-anchor="middle" font-size="11">📉</text>
+  <text x="517" y="350" text-anchor="middle" font-size="10" fill="#555">Churn Prediction</text>
+
+  <rect x="592" y="314" width="130" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="657" y="334" text-anchor="middle" font-size="11">📊</text>
+  <text x="657" y="350" text-anchor="middle" font-size="10" fill="#555">Revenue Forecast</text>
+
+  <rect x="732" y="314" width="96" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="780" y="334" text-anchor="middle" font-size="11">⚡</text>
+  <text x="780" y="350" text-anchor="middle" font-size="10" fill="#555">Auto-PO Trigger</text>
+
+  <!-- Bottom -->
+  <line x1="32" y1="368" x2="828" y2="368" stroke="#1a0000" stroke-width="1"/>
+  <text x="430" y="378" text-anchor="middle" font-size="9" fill="#333">MAESTRO POS · PT Zyntrix Artificial Intelligence Indonesia</text>
+</svg>

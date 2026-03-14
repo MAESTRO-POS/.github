@@ -1,0 +1,88 @@
+<svg width="860" height="460" viewBox="0 0 860 460" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <rect width="860" height="460" rx="16" fill="#0d1117"/>
+  <rect x="1" y="1" width="858" height="458" rx="15" fill="none" stroke="#2a0000" stroke-width="1"/>
+  <rect x="0" y="0" width="860" height="3" rx="2" fill="#ff1b2d"/>
+
+  <text x="32" y="38" font-size="10" fill="#ff1b2d" font-weight="700" letter-spacing="3">◈  SYSTEM ARCHITECTURE</text>
+  <line x1="32" y1="48" x2="828" y2="48" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Flutter App box (top) -->
+  <rect x="200" y="62" width="460" height="54" rx="10" fill="#1a0000" stroke="#ff1b2d" stroke-width="1.5"/>
+  <text x="430" y="84" text-anchor="middle" font-size="13" fill="#ff1b2d" font-weight="700" letter-spacing="1">⚡  FLUTTER WINDOWS APP</text>
+  <text x="430" y="102" text-anchor="middle" font-size="10" fill="#555">GoRouter · Riverpod 2.x · Dio · Isar Offline-First Cache · supabase_flutter SDK</text>
+
+  <!-- Arrow down from Flutter -->
+  <line x1="430" y1="116" x2="430" y2="134" stroke="#3a0000" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="424,130 436,130 430,138" fill="#3a0000"/>
+
+  <!-- Domain Row 1 -->
+  <rect x="32" y="142" width="176" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="52" y="164" font-size="12" fill="#ff4d4d" font-weight="600">🧾  POS System</text>
+  <text x="52" y="180" font-size="10" fill="#444">Multi-cashier · Offline-first</text>
+  <text x="52" y="194" font-size="10" fill="#444">ESC/POS · Cash Drawer</text>
+
+  <rect x="218" y="142" width="176" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="238" y="164" font-size="12" fill="#ff4d4d" font-weight="600">📦  Inventory</text>
+  <text x="238" y="180" font-size="10" fill="#444">Stock · HPP · BOM</text>
+  <text x="238" y="194" font-size="10" fill="#444">FIFO/FEFO · Multi-WH</text>
+
+  <rect x="404" y="142" width="176" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="424" y="164" font-size="12" fill="#ff4d4d" font-weight="600">🏭  Production</text>
+  <text x="424" y="180" font-size="10" fill="#444">Work Order · BOM</text>
+  <text x="424" y="194" font-size="10" fill="#444">QC · Waste · Jadwal</text>
+
+  <rect x="590" y="142" width="238" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="610" y="164" font-size="12" fill="#ff4d4d" font-weight="600">🛒  Procurement</text>
+  <text x="610" y="180" font-size="10" fill="#444">Auto-PO · Supplier rating</text>
+  <text x="610" y="194" font-size="10" fill="#444">AP aging · RFQ compare</text>
+
+  <!-- Domain Row 2 -->
+  <rect x="32" y="220" width="176" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="52" y="242" font-size="12" fill="#ff4d4d" font-weight="600">💰  Finance</text>
+  <text x="52" y="258" font-size="10" fill="#444">GL · AR · AP · P&amp;L</text>
+  <text x="52" y="272" font-size="10" fill="#444">Balance Sheet · Pajak</text>
+
+  <rect x="218" y="220" width="176" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="238" y="242" font-size="12" fill="#ff4d4d" font-weight="600">👥  HRD &amp; Payroll</text>
+  <text x="238" y="258" font-size="10" fill="#444">Face Attend · Shift</text>
+  <text x="238" y="272" font-size="10" fill="#444">PPh21 · BPJS · THR</text>
+
+  <rect x="404" y="220" width="176" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="424" y="242" font-size="12" fill="#ff4d4d" font-weight="600">💎  CRM</text>
+  <text x="424" y="258" font-size="10" fill="#444">Loyalty · E-Commerce</text>
+  <text x="424" y="272" font-size="10" fill="#444">Pre-order · NPS · WA</text>
+
+  <rect x="590" y="220" width="110" height="64" rx="8" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <text x="610" y="242" font-size="12" fill="#ff4d4d" font-weight="600">🏪  Outlet</text>
+  <text x="610" y="258" font-size="10" fill="#444">Multi-branch</text>
+  <text x="610" y="272" font-size="10" fill="#444">Consolidation</text>
+
+  <rect x="710" y="220" width="118" height="64" rx="8" fill="#1a0000" stroke="#ff1b2d" stroke-width="1"/>
+  <text x="730" y="242" font-size="12" fill="#ff1b2d" font-weight="700">🤖  AI</text>
+  <text x="730" y="258" font-size="10" fill="#555">GPT-4o · pgvector</text>
+  <text x="730" y="272" font-size="10" fill="#555">Forecast · RFM</text>
+
+  <!-- Arrow down to Supabase -->
+  <line x1="430" y1="284" x2="430" y2="302" stroke="#3a0000" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="424,298 436,298 430,306" fill="#3a0000"/>
+
+  <!-- Supabase box -->
+  <rect x="100" y="310" width="466" height="54" rx="10" fill="#0a1f0a" stroke="#3ecf8e" stroke-width="1.5"/>
+  <text x="333" y="332" text-anchor="middle" font-size="13" fill="#3ecf8e" font-weight="700" letter-spacing="1">🗄️  SUPABASE BACKEND</text>
+  <text x="333" y="350" text-anchor="middle" font-size="10" fill="#2a6a4a">PostgreSQL 15 · RLS Multi-tenant · Realtime · Edge Functions Deno · pgvector</text>
+
+  <!-- Cloudflare & Third-party boxes -->
+  <line x1="566" y1="337" x2="618" y2="337" stroke="#1a1a3a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="618" y="310" width="210" height="54" rx="10" fill="#0a0a1a" stroke="#2a2a5a" stroke-width="1"/>
+  <text x="723" y="332" text-anchor="middle" font-size="12" fill="#a0c4ff" font-weight="600">☁️  CLOUDFLARE</text>
+  <text x="723" y="350" text-anchor="middle" font-size="10" fill="#333">DNS · R2 Storage · CDN · Workers</text>
+
+  <!-- Third party bottom -->
+  <rect x="100" y="378" width="728" height="48" rx="10" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="464" y="398" text-anchor="middle" font-size="11" fill="#666" font-weight="600">🔌  INTEGRATIONS</text>
+  <text x="464" y="416" text-anchor="middle" font-size="10" fill="#444">Midtrans · Firebase FCM · WA Business API · Resend Email · OpenAI GPT-4o · Shorebird OTA</text>
+
+  <!-- Bottom line -->
+  <line x1="32" y1="444" x2="828" y2="444" stroke="#1a0000" stroke-width="1"/>
+  <text x="430" y="454" text-anchor="middle" font-size="9" fill="#333">MAESTRO POS · PT Zyntrix Artificial Intelligence Indonesia</text>
+</svg>

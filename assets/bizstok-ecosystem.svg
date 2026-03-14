@@ -1,0 +1,102 @@
+<svg width="860" height="360" viewBox="0 0 860 360" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <rect width="860" height="360" rx="16" fill="#0d1117"/>
+  <rect x="1" y="1" width="858" height="358" rx="15" fill="none" stroke="#2a0000" stroke-width="1"/>
+  <rect x="0" y="0" width="860" height="3" rx="2" fill="#ff1b2d"/>
+
+  <text x="32" y="38" font-size="10" fill="#ff1b2d" font-weight="700" letter-spacing="3">◈  BIZSTOK ECOSYSTEM</text>
+  <line x1="32" y1="48" x2="828" y2="48" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Root: Bizstok Platform -->
+  <rect x="280" y="60" width="300" height="46" rx="10" fill="#1a0000" stroke="#ff1b2d" stroke-width="2"/>
+  <text x="430" y="78" text-anchor="middle" font-size="13" fill="#ff1b2d" font-weight="700" letter-spacing="1">🔴  BIZSTOK PLATFORM</text>
+  <text x="430" y="96" text-anchor="middle" font-size="10" fill="#666">by PT Zyntrix Artificial Intelligence Indonesia</text>
+
+  <!-- Tree line down -->
+  <line x1="430" y1="106" x2="430" y2="124" stroke="#3a0000" stroke-width="1.5"/>
+  <line x1="150" y1="124" x2="710" y2="124" stroke="#3a0000" stroke-width="1.5"/>
+
+  <!-- Branch lines -->
+  <line x1="150" y1="124" x2="150" y2="140" stroke="#3a0000" stroke-width="1.5"/>
+  <line x1="430" y1="124" x2="430" y2="140" stroke="#3a0000" stroke-width="1.5"/>
+  <line x1="710" y1="124" x2="710" y2="140" stroke="#3a0000" stroke-width="1.5"/>
+
+  <!-- MAESTRO POS Node (center/main) -->
+  <rect x="290" y="140" width="280" height="46" rx="10" fill="#150000" stroke="#7a0000" stroke-width="1.5"/>
+  <text x="430" y="158" text-anchor="middle" font-size="13" fill="#ff1b2d" font-weight="700">🔴  MAESTRO POS</text>
+  <rect x="576" y="148" width="76" height="18" rx="9" fill="#ff1b2d"/>
+  <text x="614" y="161" text-anchor="middle" font-size="9" fill="#000" font-weight="700" letter-spacing="1">ENTERPRISE</text>
+  <text x="430" y="176" text-anchor="middle" font-size="10" fill="#555">Full ERP · 12 Domains · 68 Modules · 285+ Features</text>
+
+  <!-- Side nodes -->
+  <rect x="32" y="140" width="196" height="46" rx="8" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="130" y="161" text-anchor="middle" font-size="12" fill="#888" font-weight="600">Bizstok Lite</text>
+  <text x="130" y="178" text-anchor="middle" font-size="10" fill="#444">SME Edition · Coming Soon</text>
+
+  <rect x="632" y="140" width="196" height="46" rx="8" fill="#0f0f0f" stroke="#2a0000" stroke-width="1"/>
+  <text x="730" y="161" text-anchor="middle" font-size="12" fill="#888" font-weight="600">Bizstok API</text>
+  <text x="730" y="178" text-anchor="middle" font-size="10" fill="#444">Public API · Phase 4</text>
+
+  <!-- Module lines from MAESTRO POS -->
+  <line x1="430" y1="186" x2="430" y2="204" stroke="#3a0000" stroke-width="1.5"/>
+  <line x1="86" y1="204" x2="774" y2="204" stroke="#2a0000" stroke-width="1"/>
+
+  <!-- Module branch points -->
+  <line x1="86" y1="204" x2="86" y2="216" stroke="#2a0000" stroke-width="1"/>
+  <line x1="214" y1="204" x2="214" y2="216" stroke="#2a0000" stroke-width="1"/>
+  <line x1="342" y1="204" x2="342" y2="216" stroke="#2a0000" stroke-width="1"/>
+  <line x1="470" y1="204" x2="470" y2="216" stroke="#2a0000" stroke-width="1"/>
+  <line x1="598" y1="204" x2="598" y2="216" stroke="#2a0000" stroke-width="1"/>
+  <line x1="726" y1="204" x2="726" y2="216" stroke="#2a0000" stroke-width="1"/>
+
+  <!-- Module Cards Row 1 (6 cards) -->
+  <rect x="32" y="216" width="108" height="54" rx="8" fill="#0f0f0f" stroke="#1a0000" stroke-width="1"/>
+  <rect x="32" y="216" width="4" height="54" rx="2" fill="#ff1b2d"/>
+  <text x="52" y="236" font-size="11">🧾</text>
+  <text x="68" y="237" font-size="11" fill="#ff4d4d" font-weight="600">POS</text>
+  <text x="50" y="253" font-size="9" fill="#444">Offline-first</text>
+  <text x="50" y="264" font-size="9" fill="#444">ESC/POS</text>
+
+  <rect x="160" y="216" width="108" height="54" rx="8" fill="#0f0f0f" stroke="#1a0000" stroke-width="1"/>
+  <rect x="160" y="216" width="4" height="54" rx="2" fill="#ff1b2d"/>
+  <text x="180" y="236" font-size="11">📦</text>
+  <text x="196" y="237" font-size="11" fill="#ff4d4d" font-weight="600">Inventory</text>
+  <text x="178" y="253" font-size="9" fill="#444">FIFO/FEFO</text>
+  <text x="178" y="264" font-size="9" fill="#444">Auto-alert</text>
+
+  <rect x="288" y="216" width="108" height="54" rx="8" fill="#0f0f0f" stroke="#1a0000" stroke-width="1"/>
+  <rect x="288" y="216" width="4" height="54" rx="2" fill="#ff1b2d"/>
+  <text x="308" y="236" font-size="11">🏭</text>
+  <text x="324" y="237" font-size="11" fill="#ff4d4d" font-weight="600">Production</text>
+  <text x="306" y="253" font-size="9" fill="#444">Work Order</text>
+  <text x="306" y="264" font-size="9" fill="#444">BOM · QC</text>
+
+  <rect x="416" y="216" width="108" height="54" rx="8" fill="#0f0f0f" stroke="#1a0000" stroke-width="1"/>
+  <rect x="416" y="216" width="4" height="54" rx="2" fill="#ff1b2d"/>
+  <text x="436" y="236" font-size="11">💰</text>
+  <text x="452" y="237" font-size="11" fill="#ff4d4d" font-weight="600">Finance</text>
+  <text x="434" y="253" font-size="9" fill="#444">GL · AR · AP</text>
+  <text x="434" y="264" font-size="9" fill="#444">P&amp;L · Pajak</text>
+
+  <rect x="544" y="216" width="108" height="54" rx="8" fill="#0f0f0f" stroke="#1a0000" stroke-width="1"/>
+  <rect x="544" y="216" width="4" height="54" rx="2" fill="#ff1b2d"/>
+  <text x="564" y="236" font-size="11">👥</text>
+  <text x="580" y="237" font-size="11" fill="#ff4d4d" font-weight="600">HRD</text>
+  <text x="562" y="253" font-size="9" fill="#444">Face Attend</text>
+  <text x="562" y="264" font-size="9" fill="#444">PPh21 · BPJS</text>
+
+  <rect x="672" y="216" width="156" height="54" rx="8" fill="#1a0000" stroke="#7a0000" stroke-width="1"/>
+  <rect x="672" y="216" width="4" height="54" rx="2" fill="#ff1b2d"/>
+  <text x="692" y="236" font-size="11">🤖</text>
+  <text x="708" y="237" font-size="11" fill="#ff1b2d" font-weight="700">AI Analytics</text>
+  <text x="690" y="253" font-size="9" fill="#555">GPT-4o · Forecast</text>
+  <text x="690" y="264" font-size="9" fill="#555">RFM · Anomaly</text>
+
+  <!-- Bottom bar -->
+  <rect x="32" y="284" width="796" height="46" rx="8" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+  <text x="430" y="302" text-anchor="middle" font-size="11" fill="#555" font-weight="600">+ &nbsp; 3 MORE MODULES</text>
+  <text x="430" y="320" text-anchor="middle" font-size="10" fill="#444">🛒 Procurement &nbsp;·&nbsp; 💎 CRM &amp; E-Commerce &nbsp;·&nbsp; 🏪 Multi Outlet &amp; Branch Management</text>
+
+  <!-- Footer -->
+  <line x1="32" y1="344" x2="828" y2="344" stroke="#1a0000" stroke-width="1"/>
+  <text x="430" y="354" text-anchor="middle" font-size="9" fill="#333">MAESTRO POS · PT Zyntrix Artificial Intelligence Indonesia</text>
+</svg>

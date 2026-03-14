@@ -1,0 +1,63 @@
+<svg width="860" height="280" viewBox="0 0 860 280" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <rect width="860" height="280" rx="16" fill="#0d1117"/>
+  <rect x="1" y="1" width="858" height="278" rx="15" fill="none" stroke="#2a0000" stroke-width="1"/>
+  <rect x="0" y="0" width="860" height="3" rx="2" fill="#ff1b2d"/>
+
+  <text x="32" y="38" font-size="10" fill="#ff1b2d" font-weight="700" letter-spacing="3">◈  ABOUT ZYNTRIX</text>
+  <line x1="32" y1="48" x2="828" y2="48" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Left: info table -->
+  <rect x="32" y="62" width="480" height="188" rx="10" fill="#0a0a0a" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <line x1="32" y1="100" x2="512" y2="100" stroke="#1a0000" stroke-width="1"/>
+  <text x="52" y="86" font-size="9" fill="#555" letter-spacing="2">COMPANY</text>
+  <text x="180" y="86" font-size="13" fill="#e6edf3" font-weight="500">PT Zyntrix Artificial Intelligence Indonesia</text>
+  <line x1="170" y1="68" x2="170" y2="268" stroke="#1a0000" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <line x1="32" y1="136" x2="512" y2="136" stroke="#1a0000" stroke-width="1"/>
+  <text x="52" y="122" font-size="9" fill="#555" letter-spacing="2">PRODUCT LINE</text>
+  <text x="180" y="122" font-size="13" fill="#e6edf3" font-weight="500">Bizstok — Business Management Suite</text>
+
+  <!-- Row 3 -->
+  <line x1="32" y1="172" x2="512" y2="172" stroke="#1a0000" stroke-width="1"/>
+  <text x="52" y="158" font-size="9" fill="#555" letter-spacing="2">PLATFORM</text>
+  <text x="180" y="158" font-size="13" fill="#ff1b2d" font-weight="700">MAESTRO POS — Enterprise Edition</text>
+
+  <!-- Row 4 -->
+  <line x1="32" y1="208" x2="512" y2="208" stroke="#1a0000" stroke-width="1"/>
+  <text x="52" y="194" font-size="9" fill="#555" letter-spacing="2">COUNTRY</text>
+  <text x="180" y="194" font-size="13" fill="#e6edf3">🇮🇩  Indonesia</text>
+
+  <!-- Row 5 -->
+  <line x1="32" y1="244" x2="512" y2="244" stroke="#1a0000" stroke-width="1"/>
+  <text x="52" y="230" font-size="9" fill="#555" letter-spacing="2">CONTACT</text>
+  <text x="180" y="230" font-size="13" fill="#e6edf3">hallo@zyntrix.biz.id</text>
+
+  <!-- Row 6 -->
+  <text x="52" y="263" font-size="9" fill="#555" letter-spacing="2">GITHUB</text>
+  <text x="180" y="263" font-size="13" fill="#e6edf3">github.com/MAESTRO-POS</text>
+
+  <!-- Right: vision card -->
+  <rect x="528" y="62" width="300" height="188" rx="10" fill="#110000" stroke="#3a0000" stroke-width="1"/>
+  <rect x="528" y="62" width="300" height="4" rx="2" fill="#ff1b2d"/>
+
+  <text x="678" y="100" text-anchor="middle" font-size="28">🔴</text>
+  <text x="678" y="126" text-anchor="middle" font-size="14" fill="#ff1b2d" font-weight="700">PT Zyntrix AI</text>
+  <text x="678" y="148" text-anchor="middle" font-size="11" fill="#555">Enterprise Software &amp;</text>
+  <text x="678" y="164" text-anchor="middle" font-size="11" fill="#555">Artificial Intelligence</text>
+
+  <line x1="548" y1="178" x2="808" y2="178" stroke="#2a0000" stroke-width="1"/>
+
+  <text x="678" y="200" text-anchor="middle" font-size="10" fill="#444">Transforming Indonesian</text>
+  <text x="678" y="216" text-anchor="middle" font-size="10" fill="#444">businesses through technology</text>
+
+  <rect x="574" y="226" width="208" height="16" rx="8" fill="#1a0000"/>
+  <rect x="574" y="226" width="160" height="16" rx="8" fill="#ff1b2d" opacity="0.8"/>
+  <text x="678" y="238" text-anchor="middle" font-size="9" fill="#000" font-weight="700">IN DEVELOPMENT</text>
+
+  <!-- Footer -->
+  <line x1="32" y1="262" x2="828" y2="262" stroke="#1a0000" stroke-width="1"/>
+  <text x="430" y="274" text-anchor="middle" font-size="9" fill="#333">© 2025 PT Zyntrix Artificial Intelligence Indonesia · All rights reserved · MAESTRO POS is a product of Bizstok</text>
+</svg>
